@@ -1,2 +1,2 @@
-This is a custom sidebar  
-Second page: [Second page]
+This is a custom sidebar
+Second page: [Second page]()
